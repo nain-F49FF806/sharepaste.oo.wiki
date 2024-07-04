@@ -23,4 +23,4 @@ Welcome to the sharepaste.oo wiki!
 ### Configure server used in settings
 
 
-<img src="https://github.com/nain-F49FF806/sharepaste.oo/blob/2024.07.02/android/app/src/source-fdroid/play/listings/en-US/graphics/phone-screenshots/settings-with-instruction.jpg" alt="share" width="350"/>
+<img src="https://github.com/nain-F49FF806/sharepaste.oo/blob/2024.07.02/android/app/src/source-fdroid/play/listings/en-US/graphics/phone-screenshots/settings-with-instruction.jpg" alt="settings" width="350"/>
