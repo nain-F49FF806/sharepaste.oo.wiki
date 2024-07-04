@@ -1,0 +1,26 @@
+Welcome to the sharepaste.oo wiki!
+
+
+
+
+
+## Features
+
+* [Encrypt and Share](#encrypt-and-share)
+* [Share text from other apps](#import-text-from-other-apps)
+* [Configure server in settings](#configure-server-used-in-settings)
+
+
+### Encrypt and share
+
+![process](https://github.com/nain-F49FF806/sharepaste.oo/blob/main/.github/.assets/screenshots/process.jpg)
+![output](https://github.com/nain-F49FF806/sharepaste.oo/blob/main/.github/.assets/screenshots/output.jpg)
+
+### Import text from other apps
+
+<img src="https://github.com/nain-F49FF806/sharepaste.oo/blob/2024.04.19/.github/.assets/screenshots/share.png" alt="share" width="350"/>
+
+### Configure server used in settings
+
+
+<img src="https://github.com/nain-F49FF806/sharepaste.oo/blob/2024.07.02/android/app/src/source-fdroid/play/listings/en-US/graphics/phone-screenshots/settings-with-instruction.jpg" alt="share" width="350"/>
