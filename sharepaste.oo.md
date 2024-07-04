@@ -13,8 +13,11 @@ Welcome to the sharepaste.oo wiki!
 
 ### Encrypt and share
 
-![process](https://github.com/nain-F49FF806/sharepaste.oo/blob/main/.github/.assets/screenshots/process.jpg)
-![output](https://github.com/nain-F49FF806/sharepaste.oo/blob/main/.github/.assets/screenshots/output.jpg)
+<img src="https://github.com/nain-F49FF806/sharepaste.oo/blob/2024.06.05/android/app/src/source-fdroid/play/listings/en-US/graphics/phone-screenshots/invite-enter.jpg" alt="share" width="350"/>
+
+<img src="https://github.com/nain-F49FF806/sharepaste.oo/blob/2024.06.05/android/app/src/source-fdroid/play/listings/en-US/graphics/phone-screenshots/invite-enter-upload.jpg" alt="share" width="350"/>
+
+<img src="https://github.com/nain-F49FF806/sharepaste.oo/blob/2024.06.05/android/app/src/source-fdroid/play/listings/en-US/graphics/phone-screenshots/dark.jpg" alt="share" width="350"/>
 
 ### Import text from other apps
 
