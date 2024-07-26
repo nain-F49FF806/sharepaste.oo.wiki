@@ -9,6 +9,7 @@ Welcome to the sharepaste.oo wiki!
 * [Encrypt and Share](#encrypt-and-share)
 * [Share text from other apps](#import-text-from-other-apps)
 * [Configure server in settings](#configure-server-used-in-settings)
+* [Share media as attachment](#share-media-atachment)
 
 
 ### Encrypt and share
@@ -25,3 +26,7 @@ Welcome to the sharepaste.oo wiki!
 
 
 <img src="https://github.com/nain-F49FF806/sharepaste.oo/blob/2024.07.02/android/app/src/source-fdroid/play/listings/en-US/graphics/phone-screenshots/settings-with-instruction.jpg" alt="settings" width="300"/>
+
+### Share media attachment
+
+<img src="https://github.com/nain-F49FF806/sharepaste.oo/blob/2024.07.26/android/app/src/source-fdroid/play/listings/en-US/graphics/phone-screenshots/share-media-attachment.jpg" alt="attachment" width="300"/>
